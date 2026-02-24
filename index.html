@@ -1,0 +1,92 @@
+<!DOCTYPE html> 
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>LOVE | PROJECT</title>
+      <link rel="stylesheet" href="style.css">
+   </head>
+   <body>
+      <!-- Hero Section --> 
+      <header class="hero">
+         <div class="hero-img-wrapper"> <img src="/love1.jpg" alt="Romantic Scenery" class="hero-img"> </div>
+         <div class="overlay"></div>
+         <h1>Our Love..</h1>
+      </header>
+      <main class="container">
+         <section class="lyrics-container" aria-live="polite">
+            <div id="lyrics-box" class="lyrics"></div>
+            <span class="cursor">|</span> 
+         </section>
+         <section class="player-controls">
+            <div class="time-display"> <span id="current-time">0:00</span> / <span id="total-time">0:00</span> </div>
+            <button id="play-btn" class="play-btn" aria-label="Play Song">
+               <svg id="icon-play" viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+               </svg>
+               <svg id="icon-pause" class="hidden" viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+                  <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+               </svg>
+            </button>
+            <audio id="audio-player" preload="metadata">
+               <source src="./Mere_dil_ke_kareeb_hi_youn_song_status_Hindi_WhatsApp_status_paradise_of_quotes_256kbps.webm" type="audio/mpeg">
+               Your browser does not support the audio element. 
+            </audio>
+            <div class="toggle-wrapper"> <label class="switch"> <input type="checkbox" id="typing-toggle" checked> <span class="slider round"></span> </label> <span class="toggle-label">Typewriter Effect</span> </div>
+         </section>
+         <section class="gallery-section">
+            <h2>Memories</h2>
+            <div class="gallery-grid">
+               <div class="gallery-item">
+                  <img src="./love10.jpg" alt="Memory 1" loading="lazy"> 
+                  <div class="caption">♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</div>
+               </div>
+               <div class="gallery-item">
+                  <img src="./love2.jpg"  alt="Memory 2" loading="lazy"> 
+                  <div class="caption">♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</div>
+               </div>
+               <div class="gallery-item">
+                  <img src="./love3.jpg"  alt="Memory 3" loading="lazy"> 
+                  <div class="caption">♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</div>
+               </div>
+               <div class="gallery-item">
+                  <img src="./love4.jpg" alt="Memory 4" loading="lazy"> 
+                  <div class="caption">♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</div>
+               </div>
+               <div class="gallery-item">
+                  <img src="./love5.jpg" alt="Memory 5" loading="lazy"> 
+                  <div class="caption">♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</div>
+               </div>
+               <div class="gallery-item">
+                  <img src="./love9.jpg"  alt="Memory 6" loading="lazy"> 
+                  <div class="caption">♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</div>
+               </div>
+               <div class="gallery-item">
+                  <img src="./love7.jpg"  alt="Memory 7" loading="lazy"> 
+                  <div class="caption">♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</div>
+               </div>
+               <div class="gallery-item">
+                  <img src="./love8.jpg" alt="Memory 8" loading="lazy"> 
+                  <div class="caption">♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</div>
+               </div>
+               <div class="gallery-item">
+                  <img src="./love6.jpg"  alt="Memory 9" loading="lazy"> 
+                  <div class="caption">♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</div>
+               </div>
+            </div>
+            <div class="design">
+               <b>♡𝕀 𝕝𝕠𝕧𝕖 𝕪𝕠𝕦♡</b> 
+         </section>
+      </main>
+      <footer> </div><b> <p>ᯓ➤ To : My Love ❤️ </p></b> <p>ᯓ➤ From : Code corner</p> </footer> 
+      <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog">
+         <button id="lb-close" class="lb-close" aria-label="Close Gallery">&times;</button> <button id="lb-prev" class="lb-nav lb-prev" aria-label="Previous Image">&#10094;</button> 
+         <div class="lb-content">
+            <img id="lb-img" src="" alt="Enlarged view"> 
+            <p id="lb-caption"></p>
+         </div>
+         <button id="lb-next" class="lb-nav lb-next" aria-label="Next Image">&#10095;</button> 
+      </div>
+      <script src="script.js"></script> 
+   </body>
+</html>
